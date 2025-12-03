@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "title": "Wireless Headphones",
+        "price": 1499
+    },
+    {
+        "id": 2,
+        "title": "Bluetooth Speaker",
+        "price": 999
+    },
+    {
+        "id": 3,
+        "title": "Smart Watch",
+        "price": 1999
+    }
+]
